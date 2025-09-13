@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+    <!-- Add our foods to relevant kitchen loot groups -->
+    <append xpath="/lootcontainers/lootgroup[@name='groupFoodCommon']">
+        <item name="foodFrenchFries"/>
+        <item name="foodScrambledEggs"/>
+        <item name="foodFriedMushrooms"/>
+        <item name="foodBloodMoonStew"/>
+        <item name="foodPeaSoup"/>
+        <item name="foodCampfireHash"/>
+        <item name="foodVeggieMash"/>
+        <item name="foodGrilledMushrooms"/>
+        <item name="foodTunaSammich"/>
+        <item name="foodTunaShamSammich"/>
+    </append>
+
+    <append xpath="/lootcontainers/lootgroup[@name='groupFoodUncommon']">
+        <item name="foodPeaSoup"/>
+        <item name="foodMushroomGravy"/>
+        <item name="foodChickenNoodleSoup"/>
+        <item name="foodBeerBraisedMeat"/>
+        <item name="foodFriedMushrooms"/>
+        <item name="foodPearPie"/>
+        <item name="foodVeggieMash"/>
+        <item name="foodGrilledMushrooms"/>
+        <item name="foodTunaSammich"/>
+        <item name="foodTunaShamSammich"/>
+        <item name="foodSloppyShamSammich"/>
+    </append>
+
+    <append xpath="/lootcontainers/lootgroup[@name='groupFoodRare']">
+        <item name="foodPoutine"/>
+        <item name="foodBeefStew"/>
+        <item name="foodHolidayDinner"/>
+        <item name="foodChickenPotPie"/>
+        <item name="foodBBQPlate"/>
+        <item name="foodPearPie"/>
+        <item name="foodSurvivorsStew"/>
+        <item name="foodCampfireHash"/>
+        <item name="foodVeggieMash"/>
+        <item name="foodGrilledMushrooms"/>
+        <item name="foodTunaSammich"/>
+        <item name="foodTunaShamSammich"/>
+        <item name="foodSloppyShamSammich"/>
+    </append>
+
+</configs>
+

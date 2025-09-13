@@ -1,0 +1,63 @@
+Key,File,Type,UsedInMainMenu,NoTranslate,english,Context / Alternate Text,german,spanish,french,italian,japanese,koreana,polish,brazilian,russian,turkish,schinese,tchinese
+foodPeaSoup,items,Food,,,Pea Soup,,,,,,,,,,,,
+foodPeaSoupDesc,items,Food,,,Hearty pea soup, potato and animal fat.,,,,,,,,,,,,
+
+foodFrenchFries,items,Food,,,French Fries,,,,,,,,,,,,
+foodFrenchFriesDesc,items,Food,,,Crispy fried potatoes. A quick snack or a side.,,,,,,,,,,,,
+
+foodMushroomGravy,items,Food,,,Mushroom Gravy,,,,,,,,,,,,
+foodMushroomGravyDesc,items,Food,,,Rich gravy made with mushrooms and stock.,,,,,,,,,,,,
+
+foodPoutine,items,Food,,,Poutine,,,,,,,,,,,,
+foodPoutineDesc,items,Food,,,Fries smothered in mushroom gravy. Mmm.,,,,,,,,,,,,
+
+foodScrambledEggs,items,Food,,,Scrambled Eggs,,,,,,,,,,,,
+foodScrambledEggsDesc,items,Food,,,Eggs cooked soft and fluffy.,,,,,,,,,,,,
+
+foodBeefStew,items,Food,,,Beef Stew,,,,,,,,,,,,
+foodBeefStewDesc,items,Food,,,Hearty beef stew with potatoes and stock.,,,,,,,,,,,,
+
+foodChickenNoodleSoup,items,Food,,,Chicken Noodle Soup,,,,,,,,,,,,
+foodChickenNoodleSoupDesc,items,Food,,,Its good for your soul.,,,,,,,,,,,,
+ 
+foodBeerBraisedMeat,items,Food,,,Beer-Braised Meat,,,,,,,,,,,,
+foodBeerBraisedMeatDesc,items,Food,,,Tender meat simmered in beer. Rich and savory.,,,,,,,,,,,,
+ 
+foodHolidayDinner,items,Food,,,Holiday Dinner,,,,,,,,,,,,
+foodHolidayDinnerDesc,items,Food,,,A hearty plate of meat, corn, and potato.,,,,,,,,,,,,
+
+foodChickenPotPie,items,Food,,,Chicken Pot Pie,,,,,,,,,,,,
+foodChickenPotPieDesc,items,Food,,,A hearty bowl of savory chicken gravy and vegetables wrapped in a flaky cornmeal crust.,,,,,,,,,,,,
+
+foodBBQPlate,items,Food,,,BBQ Plate,,,,,,,,,,,,
+foodBBQPlateDesc,items,Food,,,A plate of grilled meats and vegetables.,,,,,,,,,,,,
+
+foodFriedMushrooms,items,Food,,,Fried Mushrooms,,,,,,,,,,,,
+foodFriedMushroomsDesc,items,Food,,,A plate of crispy deepfried and hand breaded Mushroom Bites.,,,,,,,,,,,,
+
+foodPearPie,items,Food,,,Pear Pie,,,,,,,,,,,,
+foodPearPieDesc,items,Food,,,A warm and sweet pie made from pears.,,,,,,,,,,,,
+
+foodSurvivorsStew,items,Food,,,Survivors Stew,,,,,,,,,,,,
+foodSurvivorsStewDesc,items,Food,,,A steamy bowl of meat and potatoes.,,,,,,,,,,,,
+
+foodVeggieMash,items,Food,,,Veggie Mash,,,,,,,,,,,,
+foodVeggieMashDesc,items,Food,,,A comforting veggie mash delight.,,,,,,,,,,,,
+
+foodCampfireHash,items,Food,,,Campfire Hash,,,,,,,,,,,,
+foodCampfireHashDesc,items,Food,,,A crispy homemade hashbrown with steak and grilled mushrooms. Classic.,,,,,,,,,,,,
+
+foodBloodMoonStew,items,Food,,,Blood Moon Stew,,,,,,,,,,,,
+foodBloodMoonStewDesc,items,Food,,,A desperate meal for desperate times. Small chance of dysentary..,,,,,,,,,,,,
+
+foodGrilledMushrooms,items,Food,,,Grilled Mushrooms,,,,,,,,,,,,
+foodGrilledMushroomsDesc,items,Food,,,Whole mushrooms roasted over an open fire grill.,,,,,,,,,,,,
+
+foodTunaSammich,items,Food,,,Tuna Sammich,,,,,,,,,,,,
+foodTunaSammichDesc,items,Food,,,A humble tuna sandwhich... reminds you of home.,,,,,,,,,,,,
+
+foodTunaShamSammich,items,Food,,,Tuna Sham Sammich,,,,,,,,,,,,
+foodTunaShamSammichDesc,items,Food,,,An upgraded version of the tuna sandwhich. MORE PROTEIN!.,,,,,,,,,,,,
+
+foodSloppyShamSammich,items,Food,,,Sloppy Sham Sammich,,,,,,,,,,,,
+foodSloppyShamSammichDesc,items,Food,,,A twist on the American classic "Sloppy Joe's".,,,,,,,,,,,,

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configs>
+    <append xpath="/traders/trader_item_groups/trader_item_group[@name='groupFoodAll']">
+        <item name="foodPeaSoup" count="1,2"/>
+        <item name="foodFrenchFries" count="1,3"/>
+        <item name="foodMushroomGravy" count="1,2"/>
+        <item name="foodPoutine" count="1,2"/>
+        <item name="foodScrambledEggs" count="1,2"/>
+        <item name="foodBeefStew" count="1,2"/>
+        <item name="foodChickenNoodleSoup" count="1,2"/>
+        <item name="foodBeerBraisedMeat" count="1,2"/>
+        <item name="foodHolidayDinner" count="1,1"/>
+        <item name="foodChickenPotPie" count="1,1"/> 
+        <item name="foodBBQPlate" count="1,1"/>
+        <item name="foodFriedMushrooms" count="1,1"/>
+        <item name="foodPearPie" count="1,1"/>
+        <item name="foodSurvivorsStew" count="1,1"/>
+        <item name="foodBloodMoonStew" count="1,1"/>
+        <item name="foodCampfireHash" count="1,1"/>
+        <item name="foodVeggieMash" count="1,1"/>
+        <item name="foodGrilledMushrooms" count="1,1"/>
+        <item name="foodTunaSammich" count="1,1"/>
+        <item name="foodTunaShamSammich" count="1,1"/>
+        <item name="foodSloppyShamSammich" count="1,1"/>
+    </append>
+
+    <append xpath="/traders/trader_item_groups/trader_item_group[@name='foodSupplies']">
+        <item name="foodPeaSoup" count="1,2"/>
+        <item name="foodFrenchFries" count="1,3"/>
+        <item name="foodMushroomGravy" count="1,2"/>
+        <item name="foodPoutine" count="1,2"/>
+        <item name="foodScrambledEggs" count="1,2"/>
+        <item name="foodBeefStew" count="1,2"/>
+        <item name="foodChickenNoodleSoup" count="1,2"/>
+        <item name="foodBeerBraisedMeat" count="1,2"/>
+        <item name="foodHolidayDinner" count="1,1"/>
+        <item name="foodChickenPotPie" count="1,1"/>
+        <item name="foodBBQPlate" count="1,1"/>
+        <item name="foodFriedMushrooms" count="1,1"/>
+        <item name="foodPearPie" count="1,1"/>
+        <item name="foodSurvivorsStew" count="1,1"/>
+        <item name="foodBloodMoonStew" count="1,1"/>
+        <item name="foodCampfireHash" count="1,1"/>
+        <item name="foodVeggieMash" count="1,1"/>
+        <item name="foodGrilledMushrooms" count="1,1"/>
+        <item name="foodTunaSammich" count="1,1"/>
+        <item name="foodTunaShamSammich" count="1,1"/>
+        <item name="foodSloppyShamSammich" count="1,1"/>
+    </append>
+</configs>
+
