@@ -11,7 +11,18 @@
         <item name="foodVeggieMash"/>
         <item name="foodGrilledMushrooms"/>
         <item name="foodTunaSammich"/>
-        <item name="foodTunaShamSammich"/>
+        <item name="foodTunaShamSammich"/>  
+        <item name="foodBreakfastShamrito"/>
+        <item name="foodChickenTenders"/>
+        <item name="foodBlueberryCustard"/>
+        <item name="foodMushroomGravy"/>
+        <item name="foodPoppedCorn"/>
+        <item name="foodBlueberryJam"/>
+        <item name="foodFriedEggs"/>
+        <item name="foodFruitSalad"/>
+        <item name="foodBoneBroth"/>
+        <item name="foodMayonnaise"/>
+         <item name="foodGiantToastedMuffin"/>
     </append>
 
     <append xpath="/lootcontainers/lootgroup[@name='groupFoodUncommon']">
@@ -26,6 +37,17 @@
         <item name="foodTunaSammich"/>
         <item name="foodTunaShamSammich"/>
         <item name="foodSloppyShamSammich"/>
+        <item name="foodMushroomGravyShamSammich"/>
+        <item name="foodBreakfastShamrito"/>
+        <item name="foodChickenTenders"/>
+        <item name="foodBlueberryCustard"/>
+        <item name="foodBoneBroth"/>
+        <item name="foodMayonnaise"/>
+        <item name="foodPoppedCorn"/>
+        <item name="foodStreetCorn"/>
+        <item name="foodBlueberryJam"/>
+        <item name="foodStirFry"/>
+        <item name="foodLambStew"/>
     </append>
 
     <append xpath="/lootcontainers/lootgroup[@name='groupFoodRare']">
@@ -42,6 +64,22 @@
         <item name="foodTunaSammich"/>
         <item name="foodTunaShamSammich"/>
         <item name="foodSloppyShamSammich"/>
+        <item name="foodMushroomGravyShamSammich"/>
+        <item name="foodBreakfastShamrito"/>
+        <item name="foodChickenTenders"/>
+        <item name="foodBlueberryCustard"/>
+        <item name="foodYellowCake"/>
+        <item name="foodChickenAndDumplings"/>
+        <item name="foodBoneBroth"/>
+        <item name="foodMayonnaise"/>
+        <item name="foodPoppedCorn"/>
+        <item name="foodStreetCorn"/>
+        <item name="foodBlueberryJam"/>
+        <item name="foodStirFry"/>
+        <item name="foodLambStew"/>
+        <item name="foodFriedEggs"/>
+        <item name="foodFruitSalad"/>
+        <item name="foodSurvivorsSkilletHash"/>
     </append>
 
 </configs>

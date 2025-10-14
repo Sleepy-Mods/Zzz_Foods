@@ -20,8 +20,8 @@ foodBeefStewDesc,items,Food,,,Hearty beef stew with potatoes and stock.,,,,,,,,,
 foodChickenNoodleSoup,items,Food,,,Chicken Noodle Soup,,,,,,,,,,,,
 foodChickenNoodleSoupDesc,items,Food,,,Its good for your soul.,,,,,,,,,,,,
  
-foodBeerBraisedMeat,items,Food,,,Beer-Braised Meat,,,,,,,,,,,,
-foodBeerBraisedMeatDesc,items,Food,,,Tender meat simmered in beer. Rich and savory.,,,,,,,,,,,,
+foodBeerBraisedMeat,items,Food,,,Beer-Braised Beef,,,,,,,,,,,,
+foodBeerBraisedMeatDesc,items,Food,,,Tender beef simmered in beer. Rich and savory.,,,,,,,,,,,,
  
 foodHolidayDinner,items,Food,,,Holiday Dinner,,,,,,,,,,,,
 foodHolidayDinnerDesc,items,Food,,,A hearty plate of meat, corn, and potato.,,,,,,,,,,,,
@@ -61,3 +61,54 @@ foodTunaShamSammichDesc,items,Food,,,An upgraded version of the tuna sandwhich. 
 
 foodSloppyShamSammich,items,Food,,,Sloppy Sham Sammich,,,,,,,,,,,,
 foodSloppyShamSammichDesc,items,Food,,,A twist on the American classic "Sloppy Joe's".,,,,,,,,,,,,
+
+foodMushroomGravyShamSammich,items,Food,,,Mushroom Gravy Sham Sammich,,,,,,,,,,,,
+foodMushroomGravyShamSammichDesc,items,Food,,,Old sham sandwhich smothered in mushroom gravy.
+
+foodBreakfastShamrito,items,Food,,,Breakfast Shamrito,,,,,,,,,,,,
+foodBreakfastShamritoDesc,items,Food,,,Chopped can of sham with scrambled eggs wrapped in a warm cornmeal tortilla..,,,,,,,,,,,,
+
+foodChickenTenders,items,Food,,,Chicken tenders,,,,,,,,,,,,
+foodChickenTendersDesc,items,Food,,,Crispy, hand batered chicken strips..,,,,,,,,,,,,
+
+foodBlueberryCustard,items,Food,,,Blueberry Custard,,,,,,,,,,,,
+foodBlueberryCustardDesc,items,Food,,,The only ingredients you need to make this delicios dish are eggs, blueberries, water, and honey..,,,,,,,,,,,,
+
+foodYellowCake,items,Food,,,Yellow Cake,,,,,,,,,,,,
+foodYellowCakeDesc,items,Food,,,A moist yellow cake with a hint of floral goldenrod flowers..,,,,,,,,,,,,
+
+foodChickenAndDumplings,items,Food,,,Chicken and Dumplings,,,,,,,,,,,,
+foodChickenAndDumplingsDesc,items,Food,,,A heart bowl of a southern classic. Tender chicken and decadent dumplings simmered in a rich gravy style broth..,,,,,,,,,,,,
+
+foodBoneBroth,items,Food,,,Bone Broth,,,,,,,,,,,,
+foodBoneBrothDesc,items,Food,,,A delicious golden broth made from animal bones..,,,,,,,,,,,,
+
+foodMayonnaise,items,Food,,,Mayonnaise,,,,,,,,,,,,
+foodMayonnaiseDesc,items,Food,,,A thick, creamy sauce made from a stable emulsion of oil, egg yolk..,,,,,,,,,,,,
+
+foodPoppedCorn,items,Food,,,Popped Corn,,,,,,,,,,,,
+foodPoppedCornDesc,items,Food,,,Mmm just like you had at the movies... Needs butter though..,,,,,,,,,,,,
+
+foodStreetCorn,items,Food,,,Street Corn,,,,,,,,,,,,
+foodStreet CornDesc,items,Food,,,Grilled corn covered in mayo..,,,,,,,,,,,,
+
+foodBlueberryJam,items,Food,,,Blueberry Jam,,,,,,,,,,,,
+foodBlueberryJamDesc,items,Food,,,Sweet rendered berries made into a jam..,,,,,,,,,,,,
+
+foodStirFry,items,Food,,,Stir Fry,,,,,,,,,,,,
+foodStirFryDesc,items,Food,,,A hearty bowl of meats and veggies..,,,,,,,,,,,,
+
+foodLambStew,items,Food,,,Lamb Stew,,,,,,,,,,,,
+foodLambStewDesc,items,Food,,,A hot bowl of tender lamb and gravy..,,,,,,,,,,,,
+
+foodFriedEggs,items,Food,,,Fried Eggs,,,,,,,,,,,,
+foodFriedEggsDesc,items,Food,,,Eggs fried in oil sunny side up..,,,,,,,,,,,,
+
+foodFruitSalad,items,Food,,,Fruit Salad,,,,,,,,,,,,
+foodFruitSaladDesc,items,Food,,,A fresh bowl of fruits..,,,,,,,,,,,,
+
+foodSurvivorsSkilletHash,items,Food,,,Survivors Skillet Hash,,,,,,,,,,,,
+foodSurvivorsSkilletHashDesc,items,Food,,,A filling and comforting meal perfect for the apocolypse..,,,,,,,,,,,,
+
+foodGiantToastedMuffin,items,Food,,,Giant Toasted Muffin,,,,,,,,,,,,
+foodGiantToastedMuffinDesc,items,Food,,,A giant toasted muffin, yum..,,,,,,,,,,,,
